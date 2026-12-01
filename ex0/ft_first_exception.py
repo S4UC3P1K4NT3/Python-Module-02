@@ -18,4 +18,3 @@ if __name__ == "__main__":
     print("Input data is 'abc'")
     test_temperature("abc")
     print("All tests completed - program didn't crash!")
-
